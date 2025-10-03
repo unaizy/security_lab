@@ -1,0 +1,1 @@
+console.log("Smart Lab System: Ready for Development!")
